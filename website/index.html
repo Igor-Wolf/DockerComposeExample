@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresentação - Olá Mundo</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #1e1e2f, #343454);
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(8px);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            opacity: 0;
+            animation: showText 1.5s 0.5s forwards;
+        }
+
+        p {
+            font-size: 1.3rem;
+            opacity: 0;
+            animation: showText 1.5s 1.5s forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to   { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes showText {
+            from { opacity: 0; transform: translateY(20px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 10px 20px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background-color: #ffcc00;
+            color: #000;
+            transition: 0.3s;
+            opacity: 0;
+            animation: showText 1.5s 2.5s forwards;
+        }
+
+        button:hover {
+            background-color: #ffdd33;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 id="titulo">Olá, mundo!</h1>
+        <p id="mensagem">Seja bem-vindo à sua primeira página com HTML, CSS e JS integrados.</p>
+
+        <button onclick="mostrarMensagem()">Clique em mim</button>
+    </div>
+
+    <script>
+        function mostrarMensagem() {
+            alert("Você clicou no botão! 🎉");
+        }
+    </script>
+
+</body>
+</html>
+
